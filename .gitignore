@@ -1,0 +1,19 @@
+# ===== Ignore large / generated directories =====
+model/
+yolo8/
+out/
+
+# ===== Python cache =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ===== Virtual environments (optional) =====
+venv/
+.env/
+.venv/
+
+# ===== OS junk =====
+.DS_Store
+Thumbs.db
